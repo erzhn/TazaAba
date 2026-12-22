@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "589220038457",
+    "project_id": "tazaaba",
+    "storage_bucket": "tazaaba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589220038457:android:58f75d553879f3215d0ae8",
+        "android_client_info": {
+          "package_name": "kg.tazaaba.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtPCglLUKG7-CutTtHqxAozty9jWSl-BU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Таза Аба</string>
+    <string name="app_tagline">Чем дышит Бишкек — качество воздуха и ИИ-советник</string>
+
+    <string name="nav_home">Главная</string>
+    <string name="nav_forecast">Прогноз</string>
+    <string name="nav_places">Места</string>
+    <string name="nav_agent">ИИ-агент</string>
+    <string name="profile">Профиль</string>
+
+    <string name="data_source">Данные: модель CAMS (Copernicus) через Open-Meteo. Это прогнозная модель, а не городские датчики.</string>
+    <string name="ai_disclaimer">Совет сформирован ИИ и носит информационный характер, это не медицинская рекомендация.</string>
+</resources>

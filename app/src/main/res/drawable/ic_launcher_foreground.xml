@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- горы -->
+    <path android:fillColor="#7FD1E8" android:pathData="M30,72 L46,50 L54,60 L62,46 L78,72 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M62,46 L67,53 L64,52 L62,55 L60,52 L57,53 Z"/>
+    <!-- облако -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M40,46 a8,8 0 0 1 8,-8 a10,10 0 0 1 19,3 a6,6 0 0 1 1,12 h-27 a7,7 0 0 1 -1,-7 z"/>
+    <!-- линия воздуха -->
+    <path android:strokeColor="#F2C230" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M34,78 Q44,74 54,78 T74,78"/>
+</vector>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основная палитра: глубокий бирюзовый (небо + горы) -->
+    <color name="primary">#0F6E8C</color>
+    <color name="primary_dark">#0A4F66</color>
+    <color name="primary_light">#D7EEF5</color>
+    <color name="accent">#F2994A</color>
+
+    <color name="background">#F3F6F9</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1B2733</color>
+    <color name="text_secondary">#5F6B7A</color>
+    <color name="divider">#E3E8EE</color>
+
+    <color name="offline_bg">#FFF3E0</color>
+    <color name="offline_text">#8A4B00</color>
+    <color name="error">#C62828</color>
+
+    <color name="bubble_user">#0F6E8C</color>
+    <color name="bubble_agent">#FFFFFF</color>
+    <color name="bubble_tool">#E8F1F4</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

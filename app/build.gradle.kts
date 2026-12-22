@@ -54,5 +54,8 @@ dependencies {
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.auth)   // регистрация и вход
     implementation(libs.firebase.ai)     // Gemini через Firebase AI Logic
+    // App Check: защита ИИ от чужих приложений
+    debugImplementation(libs.firebase.appcheck.debug)
+    releaseImplementation(libs.firebase.appcheck.playintegrity)
     implementation(libs.kotlinx.serialization.json) // JsonObject для ИИ-агента
 }

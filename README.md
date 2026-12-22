@@ -18,7 +18,14 @@ Android-приложение (Kotlin, XML) для СРС.
 
 Проект Firebase уже подключён: `app/google-services.json` относится к проекту `tazaaba`. Включены вход Email/Password и AI Logic (Gemini Developer API, бесплатный тариф Spark).
 
-**App Check.** Для AI Logic он переведён в режим наблюдения. 21 января 2027 года Google включит его автоматически, и ИИ-функции этой сборки перестанут отвечать, пока App Check не подключён в приложении. Остальные функции продолжат работать.
+**App Check** подключён в приложении (`TazaAbaApp.kt`). С 21 января 2027 года Firebase требует его для AI Logic без возможности отключить.
+
+- Отладочная сборка (`app-debug.apk`) использует отладочный токен. Его нужно зарегистрировать **на каждом устройстве** отдельно:
+  1. Запустите приложение и задайте вопрос ИИ.
+  2. В Logcat найдите строку `Enter this debug secret into the allow list` (фильтр `DebugAppCheckProvider`).
+  3. Firebase Console → App Check → Apps → меню приложения `kg.tazaaba.app` → Manage debug tokens → добавьте токен.
+  Токен не коммитьте и никому не передавайте. После переустановки или очистки данных он меняется.
+- Релизная сборка использует Play Integrity: нужно зарегистрировать SHA-256 подписи в App Check и связать проект в Google Play Console.
 
 Чтобы подключить другой проект Firebase:
 
